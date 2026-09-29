@@ -5,8 +5,8 @@ Regenerate with ``python scripts/gen_keywords.py``; verify with
 Provenance
 ----------
 Source grammar : pssparser ``src/PSSLexer.g4``
-  sha256       : 815d3d4e5574cf4cd55cb13b5a9c9ab006d8fd6aed5423b424425565cb74e15e
-  last commit  : e52c0daf6e13bec9faa4a0ad172657f865bc8958 2026-09-02
+  sha256       : 622fa8e39d2f473dfcfcf7c10c13cec750b8a52b29ca77f02a1098302fdf0785
+  last commit  : 0fd1ffb79037d986ba059b900ff83985f16d2a15 2026-09-23
   keywords     : 107 reserved words read from the grammar
 Classification reviewed against : PSS 3.1 Draft 19 (2026-07-14)
 
@@ -15,8 +15,8 @@ unchanged grammar must produce a byte-identical file, or the drift-guard
 test (T7.1) reports a diff on every run.
 """
 
-GRAMMAR_SHA256 = '815d3d4e5574cf4cd55cb13b5a9c9ab006d8fd6aed5423b424425565cb74e15e'
-GRAMMAR_COMMIT = 'e52c0daf6e13bec9faa4a0ad172657f865bc8958 2026-09-02'
+GRAMMAR_SHA256 = '622fa8e39d2f473dfcfcf7c10c13cec750b8a52b29ca77f02a1098302fdf0785'
+GRAMMAR_COMMIT = '0fd1ffb79037d986ba059b900ff83985f16d2a15 2026-09-23'
 LRM_REVISION = 'PSS 3.1 Draft 19 (2026-07-14)'
 
 #: Type-declaring keywords -> Keyword.Declaration.
