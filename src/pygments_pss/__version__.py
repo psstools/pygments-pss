@@ -13,7 +13,7 @@ the package is necessarily installed.
 import os
 import re
 
-BASE = "0.1.0"
+BASE = "0.1.1"
 SUFFIX = ""
 
 __version__ = (BASE, SUFFIX)
