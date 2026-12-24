@@ -28,6 +28,14 @@ component pss_top {
 ```
 ````
 
+A page built with Sphinx:
+
+![A Sphinx page with a highlighted PSS listing](https://raw.githubusercontent.com/PSSTools/pygments-pss/main/docs/images/sphinx.png)
+
+and the same file in a terminal:
+
+![The output of pygmentize uart.pss, in color](https://raw.githubusercontent.com/PSSTools/pygments-pss/main/docs/images/terminal.png)
+
 Targets **PSS 3.1** (Draft 19), including annotations, monitors, behavioral coverage and
 triple-quoted target templates, and lexes earlier revisions unchanged.
 

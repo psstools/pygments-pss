@@ -8,6 +8,11 @@
 $ pygmentize uart.pss
 ```
 
+```{image} images/terminal.png
+:alt: The output of pygmentize uart.pss, with keywords, type names, strings and numbers in color
+:width: 520px
+```
+
 Name the language when the source comes from a pipe, and pick a formatter for a
 terminal with 256 colors:
 

@@ -13,6 +13,12 @@ markdown_extensions:
   - pymdownx.superfences
 ```
 
+A page built with these settings:
+
+```{image} images/material.png
+:alt: A page in the Material theme with a highlighted PSS listing
+```
+
 ## Default theme
 
 The default theme highlights in the browser with highlight.js, which has no PSS.
@@ -38,6 +44,12 @@ and add it to `mkdocs.yml`:
 ```yaml
 extra_css:
   - pygments.css
+```
+
+A page built with these settings:
+
+```{image} images/mkdocs.png
+:alt: A page in the default MkDocs theme with a highlighted PSS listing
 ```
 
 ## Write a listing
