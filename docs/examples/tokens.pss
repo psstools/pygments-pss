@@ -1,0 +1,10 @@
+/// Copies one block.
+@pssunit_pkg::test{.group = "smoke"}
+action copy_a : base_a {
+    rand bit[32] size;
+    constraint size in [8'h10 .. 0xFF];
+
+    exec body C = """
+        copy({{size}});
+    """;
+}

@@ -1,5 +1,7 @@
 # pygments-pss
 
+**Documentation: <https://psstools.github.io/pygments-pss/>**
+
 A [Pygments](https://pygments.org) lexer for the Accellera **Portable Test and Stimulus
 Standard** (PSS), packaged as a plugin. Installing it is the entire configuration step:
 
@@ -7,8 +9,8 @@ Standard** (PSS), packaged as a plugin. Installing it is the entire configuratio
 pip install pygments-pss
 ```
 
-After that, `pss` is a language Pygments knows about everywhere it looks — no
-`conf.py` entry, no `mkdocs.yml` entry, no registration call:
+After that, `pss` is a language Pygments knows about everywhere it looks, with no
+registration call:
 
 ```bash
 pygmentize -l pss my_test.pss
@@ -51,8 +53,10 @@ MyST/Markdown fences (```` ```pss ````) work the same way. Options go through
 highlight_options = {"pss": {"builtins": False}}
 ```
 
-**MkDocs** — install the package; `pymdownx.highlight` picks it up. No `mkdocs.yml`
-change is needed beyond whatever highlighting extension you already use.
+**MkDocs** — install the package and turn on `pymdownx.highlight` or `codehilite`,
+if your `mkdocs.yml` does not already: MkDocs' default theme highlights with
+highlight.js, which has no PSS. See
+[the MkDocs page](https://psstools.github.io/pygments-pss/mkdocs.html).
 
 **Command line**
 
