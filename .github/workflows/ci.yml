@@ -163,7 +163,9 @@ jobs:
   # the manylinux image -- that is the only difference.
   # --------------------------------------------------------------------
   test:
-    runs-on: ubuntu-latest
+    # GitHub's ubuntu-latest image (26.04) has no Python 3.9 for setup-python;
+    # 22.04 still does.
+    runs-on: ${{ matrix.python == '3.9' && 'ubuntu-22.04' || 'ubuntu-latest' }}
     strategy:
       # Every leg reports independently: one broken interpreter should not
       # hide the state of the other eleven.
